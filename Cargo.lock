@@ -306,7 +306,7 @@ checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
 
 [[package]]
 name = "feuer"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "bytes",
  "feuer-historian",
@@ -325,7 +325,7 @@ dependencies = [
 
 [[package]]
 name = "feuer-historian"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "feuer-utils",
  "parking_lot",
@@ -334,7 +334,7 @@ dependencies = [
 
 [[package]]
 name = "feuer-memory"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "bytes",
  "bytesize",
@@ -350,7 +350,7 @@ dependencies = [
 
 [[package]]
 name = "feuer-replay"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "async-channel",
  "bytes",
@@ -368,7 +368,7 @@ dependencies = [
 
 [[package]]
 name = "feuer-storage"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "binggan",
  "blake3",
@@ -396,7 +396,7 @@ dependencies = [
 
 [[package]]
 name = "feuer-utils"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "bytesize",
  "getrandom 0.4.3",
