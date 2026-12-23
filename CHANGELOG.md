@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-22
+
+### Changed
+
+- Sharded in-flight pending fetches across 64 `parking_lot::Mutex` shards and removed completed or cancelled entries immediately when the shared future drops.
+- Rounded memory and disk shard counts up to the next power of two and switched shard selection across memory, disk, access history, and pending fetches to bitmasking on `ObjectKeyHash`.
+- Bumped the disk header format tag from `FEUHDR16` to `FEUHDR17` for power-of-two disk sharding, clearing older disk cache files on open.
+
 ## [0.2.0] - 2026-12-09
 
 ### Added
@@ -30,6 +38,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Aligned buffer pooling, 1-MiB chunked disk layout, separate read and write `io_uring` queues, source fallthrough under disk pressure, and in-flight fetch sharing.
 - `mixtrics` metrics integration and `FETR v1` access-trace capture for offline replay.
 
-[Unreleased]: https://github.com/feuer-rs/feuer/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/feuer-rs/feuer/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/feuer-rs/feuer/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/feuer-rs/feuer/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/feuer-rs/feuer/releases/tag/v0.1.0
